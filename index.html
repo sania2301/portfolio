@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Sania Tariq portfolio - Software Engineering undergraduate focused on Android Development, Java, Python, SQL, and Web Development." />
+  <title>Sania Tariq | Portfolio</title>
+  <link rel="stylesheet" href="stylesheet.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">Sania.</div>
+    <ul class="nav-links">
+      <li><a href="#home"         class="nav-link active">Home</a></li>
+      <li><a href="#about"        class="nav-link">About</a></li>
+      <li><a href="#projects"     class="nav-link">Projects</a></li>
+      <li><a href="#skills"       class="nav-link">Skills</a></li>
+      <li><a href="#certificates" class="nav-link">Certificates</a></li>
+      <li><a href="#education"    class="nav-link">Education</a></li>
+      <li><a href="cv.pdf" target="_blank" class="nav-link resume-nav-btn"><i class="fas fa-file-pdf"></i> Resume</a></li>
+      <li><a href="#contact"      class="nav-link">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" type="button" aria-label="Open navigation menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <section class="home" id="home">
+    <div class="home-content">
+      <p class="availability-pill"><i class="fas fa-code"></i> Software Engineering Student</p>
+      <h1>Hi, I'm <span class="highlight">Sania Tariq</span></h1>
+      <h2 class="typing-wrapper">
+        <span id="typed-text"></span><span class="cursor">|</span>
+      </h2>
+      <p class="home-desc">
+        Dedicated Software Engineering student at COMSATS Sahiwal with a strong focus on Native Android Development, Desktop GUI tools, and Relational Database Systems. I build functional, high-performance applications designed to bridge user requirements and robust software architecture.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="primary-btn"><i class="fas fa-layer-group"></i> View Projects</a>
+        <a href="cv.pdf" target="_blank" class="secondary-btn"><i class="fas fa-file-pdf"></i> View CV</a>
+        <a href="#contact" class="secondary-btn"><i class="fab fa-whatsapp"></i> Chat on WhatsApp</a>
+      </div>
+      <div class="hero-stats" aria-label="Portfolio highlights">
+        <div class="stat-card">
+          <strong>10</strong>
+          <span>Total Projects</span>
+        </div>
+        <div class="stat-card">
+          <strong>Play Store</strong>
+          <span>Deployed App</span>
+        </div>
+        <div class="stat-card">
+          <strong>COMSATS</strong>
+          <span>SE Undergraduate</span>
+        </div>
+      </div>
+      <div class="social-icons">
+        <a href="https://github.com/sania2301" target="_blank" class="social-btn" title="GitHub">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/sania-tariq-285166378" target="_blank" class="social-btn" title="LinkedIn">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+        <a href="mailto:saniatariq873@gmail.com" class="social-btn" title="Email">
+          <i class="fas fa-envelope"></i>
+        </a>
+      </div>
+    </div>
+    <div class="home-img">
+      <div class="profile-card-note">
+        <i class="fas fa-mobile-alt"></i>
+        <span>Android &amp; Software Solutions</span>
+      </div>
+      <div class="img-box">
+        <img src="sania.jpeg" alt="Sania Tariq Profile Picture" />
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <h2 class="section-heading">About <span class="highlight">Me</span></h2>
+    <div class="about-container">
+      <div class="about-avatar">
+        <div class="avatar-ring">
+          <div class="avatar-inner">
+            <span class="avatar-emoji"><i class="fas fa-laptop-code"></i></span>
+          </div>
+        </div>
+        <h3 class="about-title">Software Engineering Undergraduate</h3>
+      </div>
+      <p class="about-text">
+        I am a detail-oriented developer seeking opportunities to apply academic foundations and practical programming skills to real-world software engineering challenges. My experience spans full lifecycle application development—from designing normalized database schemas in MySQL to engineering native Android applications using CameraManager APIs and deploying them to Google Play Console Closed Testing tracks.
+      </p>
+      <div class="about-highlights">
+        <div class="about-highlight">
+          <i class="fab fa-android"></i>
+          <span>Android Apps</span>
+        </div>
+        <div class="about-highlight">
+          <i class="fas fa-database"></i>
+          <span>SQL Databases</span>
+        </div>
+        <div class="about-highlight">
+          <i class="fas fa-code"></i>
+          <span>Java &amp; Python</span>
+        </div>
+        <div class="about-highlight">
+          <i class="fas fa-globe"></i>
+          <span>Web Development</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPLETE 10 FEATURED PROJECTS -->
+  <section class="projects" id="projects">
+    <h2 class="section-heading">Featured <span class="highlight">Projects</span></h2>
+    <p class="projects-intro">
+      Practical software and academic projects covering Android Development, Machine Learning, Cryptography, Network Architecture, and Web Engineering.
+    </p>
+    <div class="projects-grid">
+
+      <!-- 1. Secure Encryption Web App (Flask Video Demo) -->
+      <div class="project-card">
+        <div class="project-visual project-visual-java">
+          <div class="project-icon"><i class="fas fa-user-lock"></i></div>
+          <span class="project-status">Python / Flask</span>
+        </div>
+        <div class="project-body">
+          <div class="project-header">
+            <div>
+              <p class="project-kicker">Web Application</p>
+              <h3 class="project-title">Secure Encryption Web Application</h3>
+            </div>
+          </div>
+          <p class="project-sub">Python | Flask | Cryptography | User Authentication | SQL Logs</p>
+          <p class="project-desc">Full-featured Flask web platform featuring user authentication, encrypted messaging pipelines, real-time message decryption, and database activity tracking.</p>
+          <div class="project-tags">
+            <span>Flask</span><span>Python</span><span>Cryptography</span><span>SQL</span>
+          </div>
+          <div class="project-footer-btn">
+            <button class="view-project-btn" onclick="openVideoModal('1.mp4')">
+              <span>Watch Video Demo</span>
+              <i class="fas fa-play-circle"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2. Diabetes Prediction System (ML Video Demo) -->
+      <div class="project-card">
+        <div class="project-visual project-visual-db">
+          <div class="project-icon"><i class="fas fa-brain"></i></div>
+          <span class="project-status">Machine Learning</span>
+        </div>
+        <div class="project-body">
+          <div class="project-header">
+            <div>
+              <p class="project-kicker">AI &amp; Data Science</p>
+              <h3 class="project-title">Diabetes Prediction &amp; Classification Model</h3>
+            </div>
+          </div>
+          <p class="project-sub">Python | Scikit-Learn | Random Forest | GridSearchCV | Seaborn</p>
+          <p class="project-desc">End-to-end classification pipeline built using Random Forest, optimized with 5-fold cross-validation GridSearchCV, correlation heatmaps, and confusion matrix evaluations.</p>
+          <div class="project-tags">
+            <span>Machine Learning</span><span>Scikit-Learn</span><span>Random Forest</span><span>Seaborn</span>
+          </div>
+          <div class="project-footer-btn">
+            <button class="view-project-btn" onclick="openVideoModal('2.mp4')">
+              <span>Watch Video Demo</span>
+              <i class="fas fa-play-circle"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3. Flashlight Controller Native Mobile App (CV Project) -->
+      <div class="project-card">
+        <div class="project-visual project-visual-android">
+          <div class="project-icon"><i class="fas fa-mobile-alt"></i></div>
+          <span class="project-status">Play Store</span>
+        </div>
+        <div class="project-body">
+          <div class="project-header">
+            <div>
+              <p class="project-kicker">Mobile Application</p>
+              <h3 class="project-title">Flashlight Controller Native Android App</h3>
+            </div>
+          </div>
+          <p class="project-sub">Java | Android Studio | CameraManager API | Play Console</p>
+          <p class="project-desc">Native Android utility utilizing hardware-level CameraManager APIs for zero-latency torch toggling. Configured production assets and successfully deployed to Google Play Console Closed Testing track.</p>
+          <div class="project-tags">
+            <span>Android</span><span>Java</span><span>CameraManager</span><span>Play Console</span>
+          </div>
+          <div class="project-footer-btn">
+            <a class="view-project-btn" href="cv.pdf" target="_blank">
+              <span>View in CV</span>
+              <i class="fas fa-file-pdf"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4. University Email Generator & Verification (CV Project) -->
+      <div class="project-card">
+        <div class="project-visual project-visual-java">
+          <div class="project-icon"><i class="fas fa-envelope-open-text"></i></div>
+          <span class="project-status">Desktop GUI</span>
+        </div>
+        <div class="project-body">
+          <div class="project-header">
+            <div>
+              <p class="project-kicker">Desktop Application</p>
+              <h3 class="project-title">University Email Generator &amp; Verification</h3>
+            </div>
+          </div>
+          <p class="project-sub">Java | Swing GUI | Regex Pattern Validation | File I/O</p>
+          <p class="project-desc">Built a standalone desktop GUI application to generate, validate, and parse standardized institutional student email patterns with persistent batch text file exports.</p>
+          <div class="project-tags">
+            <span>Java</span><span>Swing GUI</span><span>Regex</span><span>File I/O</span>
+          </div>
+          <div class="project-footer-btn">
+            <a class="view-project-btn" href="cv.pdf" target="_blank">
+              <span>View in CV</span>
+              <i class="fas fa-file-pdf"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5. Library Management & Catalog System (CV Project) -->
+      <div class="project-card">
+        <div class="project-visual project-visual-db">
+          <div class="project-icon"><i class="fas fa-book"></i></div>
+          <span class="project-status">Database System</span>
+        </div>
+        <div class="project-body">
+          <div class="project-header">
+            <div>
+              <p class="project-kicker">Database Architecture</p>
+              <h3 class="project-title">Library Management &amp; Catalog System</h3>
+            </div>
+          </div>
+          <p class="project-sub">Python | MySQL Relational Database | 3NF Normalization | CRUD</p>
+          <p class="project-desc">Engineered an automated library inventory manager handling issue tracking, book catalog search indexing, and real-time inventory queries with normalized relational schemas.</p>
+          <div class="project-tags">
+            <span>Python</span><span>MySQL</span><span>SQL</span><span>CRUD</span>
+          </div>
+          <div class="project-footer-btn">
+            <a class="view-project-btn" href="cv.pdf" target="_blank">
+              <span>View in CV</span>
+              <i class="fas fa-file-pdf"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 6. Responsive Web Application Suite (CV Project) -->
+      <div class="project-card">
+        <div class="project-visual project-visual-web">
+          <div class="project-icon"><i class="fas fa-laptop-code"></i></div>
+          <span class="project-status">Web Frontend</span>
+        </div>
+        <div class="project-body">
+          <div class="project-header">
+            <div>
+              <p class="project-kicker">Frontend Development</p>
+              <h3 class="project-title">Responsive Web Application Suite</h3>
+            </div>
+          </div>
+          <p class="project-sub">HTML5 | CSS3 | Modern JavaScript | Vercel Deployment</p>
+          <p class="project-desc">A suite of single-page responsive web applications featuring real-time DOM manipulation, custom CSS animations, and continuous cloud deployment pipelines.</p>
+          <div class="project-tags">
+            <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Vercel</span>
+          </div>
+          <div class="project-footer-btn">
+            <a class="view-project-btn" href="cv.pdf" target="_blank">
+              <span>View in CV</span>
+              <i class="fas fa-file-pdf"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 7. Secure Cryptographic Messaging Script (Python File) -->
+      <div class="project-card">
+        <div class="project-visual project-visual-java">
+          <div class="project-icon"><i class="fas fa-user-shield"></i></div>
+          <span class="project-status">Python Script</span>
+        </div>
+        <div class="project-body">
+          <div class="project-header">
+            <div>
+              <p class="project-kicker">Information Security</p>
+              <h3 class="project-title">Secure Messaging CLI &amp; Encryption Engine</h3>
+            </div>
+          </div>
+          <p class="project-sub">Python | Fernet Symmetric Encryption | SHA-256 | JSON</p>
+          <p class="project-desc">End-to-end encrypted messaging CLI application with SHA-256 hashed password authentication, dynamic Fernet key handling, and background payload encryption.</p>
+          <div class="project-tags">
+            <span>Python</span><span>Cryptography</span><span>SHA-256</span><span>Fernet</span>
+          </div>
+          <div class="project-footer-btn">
+            <a class="view-project-btn" href="mid_lab_project_is.py" target="_blank" download>
+              <span>View Python File</span>
+              <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 8. Smart Campus Network Topology (CN Project Report) -->
+      <div class="project-card">
+        <div class="project-visual project-visual-android">
+          <div class="project-icon"><i class="fas fa-network-wired"></i></div>
+          <span class="project-status">Computer Networks</span>
+        </div>
+        <div class="project-body">
+          <div class="project-header">
+            <div>
+              <p class="project-kicker">Network Architecture</p>
+              <h3 class="project-title">Smart Campus Multi-VLAN Topology</h3>
+            </div>
+          </div>
+          <p class="project-sub">Cisco Packet Tracer | Inter-VLAN Routing | DHCP | Static Routing</p>
+          <p class="project-desc">Designed an enterprise campus network infrastructure with segmented VLANs (Admin, Faculty, Students, IT), Router-on-a-Stick inter-VLAN routing, and automated DHCP pools.</p>
+          <div class="project-tags">
+            <span>Packet Tracer</span><span>VLANs</span><span>DHCP</span><span>Network Security</span>
+          </div>
+          <div class="project-footer-btn">
+            <a class="view-project-btn" href="CN MID PROJECT (1).pdf" target="_blank">
+              <span>View Project PDF</span>
+              <i class="fas fa-file-pdf"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 9. React Client-Server Validation Form (React File) -->
+      <div class="project-card">
+        <div class="project-visual project-visual-web">
+          <div class="project-icon"><i class="fab fa-react"></i></div>
+          <span class="project-status">React Component</span>
+        </div>
+        <div class="project-body">
+          <div class="project-header">
+            <div>
+              <p class="project-kicker">Full-Stack Component</p>
+              <h3 class="project-title">React Client-Server Validation Form</h3>
+            </div>
+          </div>
+          <p class="project-sub">React.js | Axios | Express REST API | Form Sanitization</p>
+          <p class="project-desc">Interactive form component with client-side validation logic, email verification checks, and Axios integration connected to a backend REST server.</p>
+          <div class="project-tags">
+            <span>React.js</span><span>Axios</span><span>REST API</span><span>JavaScript</span>
+          </div>
+          <div class="project-footer-btn">
+            <a class="view-project-btn" href="ContactForm.jsx" target="_blank" download>
+              <span>View React File</span>
+              <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 10. Java/C++ to Python Programming Core (Concepts PDF) -->
+      <div class="project-card">
+        <div class="project-visual project-visual-db">
+          <div class="project-icon"><i class="fas fa-file-code"></i></div>
+          <span class="project-status">Programming Guide</span>
+        </div>
+        <div class="project-body">
+          <div class="project-header">
+            <div>
+              <p class="project-kicker">Language Migration</p>
+              <h3 class="project-title">Java &amp; C++ to Python Syntax Suite</h3>
+            </div>
+          </div>
+          <p class="project-sub">Python | Java | C++ | OOP | Data Structures | File Handling</p>
+          <p class="project-desc">Comprehensive reference implementation mapping core OOP paradigms, loops, collections, and file handling patterns from Java/C++ directly to Python syntax.</p>
+          <div class="project-tags">
+            <span>Python</span><span>Java</span><span>C++</span><span>OOP Concepts</span>
+          </div>
+          <div class="project-footer-btn">
+            <a class="view-project-btn" href="Java_Cpp_to_Python_Full_List.pdf" target="_blank">
+              <span>View Concepts PDF</span>
+              <i class="fas fa-file-pdf"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="skills" id="skills">
+    <h2 class="section-heading">My <span class="highlight">Skills</span></h2>
+    <div class="skills-grid">
+      <div class="skills-col">
+        <h3 class="skills-col-title"><span><i class="fas fa-code"></i></span> Programming &amp; Mobile</h3>
+        <div class="skill-item">
+          <div class="skill-info"><span>Java</span><span>85%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-info"><span>Android Studio (Native Apps)</span><span>82%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-info"><span>Python</span><span>80%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-info"><span>HTML5 / CSS3 / JavaScript</span><span>88%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+        </div>
+      </div>
+      <div class="skills-col">
+        <h3 class="skills-col-title"><span><i class="fas fa-tools"></i></span> Engineering &amp; Tools</h3>
+        <div class="skill-item">
+          <div class="skill-info"><span>MySQL &amp; Relational Databases</span><span>82%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-info"><span>Object-Oriented Programming (OOP)</span><span>85%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-info"><span>Git &amp; GitHub Version Control</span><span>80%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-info"><span>Play Console Release Deployment</span><span>80%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Single Certificate Section -->
+  <section class="certificates" id="certificates">
+    <h2 class="section-heading">My <span class="highlight">Certificates</span></h2>
+    <div class="cert-container">
+      <div class="cert-card">
+        <div class="cert-img">
+          <img src="certificate.jpeg" alt="Software Engineering Certificate" />
+        </div>
+        <div class="cert-content">
+          <h4>Android App Development &amp; Software Engineering</h4>
+          <p>Professional Development Certificate</p>
+          <a href="certificate.jpeg" target="_blank" class="view-btn">View Certificate</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="journey" id="education">
+    <h2 class="section-heading">My <span class="highlight">Journey</span></h2>
+    <div class="journey-container">
+      <div class="journey-column">
+        <h3 class="journey-title">Education</h3>
+        <div class="journey-box">
+          <div class="journey-card">
+            <div class="card-dot"></div>
+            <div class="card-date">2024 - 2028</div>
+            <h4 class="card-title">BS Software Engineering - COMSATS Sahiwal</h4>
+            <p class="card-desc">
+              Pursuing Bachelor's in Software Engineering. Gaining core competencies in Object-Oriented Software Engineering, Mobile Computing, Relational Databases, and Agile Development workflows.
+            </p>
+          </div>
+          <div class="journey-card" style="margin-top: 1.5rem;">
+            <div class="card-dot"></div>
+            <div class="card-date">2021 - 2023</div>
+            <h4 class="card-title">FSc Pre-Medical - Aspire College Renala Khurd</h4>
+            <p class="card-desc">
+              Completed Higher Secondary School Certificate focusing on analytical discipline and science fundamentals.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2 class="section-heading">Contact <span class="highlight">Me!</span></h2>
+    <p class="contact-intro">
+      Have an internship opportunity, project collaboration, or query? Fill out the form to chat directly on WhatsApp.
+    </p>
+    <form class="contact-form" id="contact-form">
+      <div class="form-row">
+        <input type="text" id="senderName" name="Name" placeholder="Full Name" required />
+        <input type="email" id="senderEmail" name="Email" placeholder="Email Address" required />
+      </div>
+      <div class="form-row">
+        <input type="tel" id="senderPhone" name="phone" placeholder="Your Phone / WhatsApp No" /> 
+        <input type="text" id="msgSubject" name="subject" placeholder="Subject"/> 
+      </div>
+      <textarea id="senderMessage" name="Message" placeholder="Your Message" rows="6" required></textarea>
+      <button type="submit" class="submit-btn"><i class="fab fa-whatsapp"></i> Send via WhatsApp</button>
+    </form>
+  </section>
+
+  <!-- Video Popup Modal -->
+  <div id="videoModal" class="modal" onclick="closeVideoModal(event)">
+    <div class="modal-content">
+      <span class="close-btn" onclick="closeVideoModal()">&times;</span>
+      <video id="modalVideoPlayer" controls>
+        <source src="" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+    </div>
+  </div>
+
+  <a href="#home" class="scroll-top" id="scrollTop" title="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </a>
+
+  <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thank You | Sania Tariq</title>
+    <link rel="stylesheet" href="stylesheet.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+    <style>
+        .success-wrapper {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: var(--bg-primary);
+            padding: 1rem;
+        }
+        .success-card {
+            background: var(--bg-card);
+            padding: 3rem 2rem;
+            border-radius: 20px;
+            border: 1px solid var(--border);
+            text-align: center;
+            max-width: 480px;
+            box-shadow: 0 0 30px rgba(33, 230, 230, 0.15);
+        }
+        .success-icon {
+            font-size: 3.8rem;
+            color: #25D366;
+            margin-bottom: 1.2rem;
+        }
+        .whatsapp-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: #25D366;
+            color: white;
+            padding: 12px 24px;
+            border-radius: 12px;
+            font-weight: 700;
+            font-size: 1rem;
+            margin-top: 1.8rem;
+            transition: 0.3s ease;
+        }
+        .whatsapp-btn:hover {
+            background: #1da851;
+            transform: translateY(-3px);
+            color: white;
+        }
+        .back-link {
+            display: block;
+            margin-top: 1.5rem;
+            color: var(--accent);
+            font-size: 0.9rem;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="success-wrapper">
+        <div class="success-card">
+            <div class="success-icon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <h1 class="highlight">Message Received!</h1>
+            <p style="color: var(--text-secondary); margin-top: 1rem; line-height: 1.6;">
+                Thank you for reaching out! Sania Tariq has received your message and will respond shortly.
+            </p>
+
+            <a href="https://wa.me/923432110216?text=Hi%20Sania,%20I%20visited%20your%20portfolio%20and%20wanted%20to%20connect!" 
+               class="whatsapp-btn" target="_blank">
+                <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+            </a>
+
+            <a href="index.html" class="back-link">Back to Home</a>
+        </div>
+    </div>
+
+</body>
+</html>
